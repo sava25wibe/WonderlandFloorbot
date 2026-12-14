@@ -1,0 +1,12 @@
+# config.py
+
+BOT_TOKEN = "9154201705:AAHF_ZPEFjW-uiQTNSLdHkek0f5CSVtmBKw"
+CRYPTO_PAY_TOKEN = "701702:AAf76buZ9jpfTh5i96GgGCS0bWIpQoStIMh"
+
+# Настройки подписки
+SUBSCRIPTION_PRICE = 3          # USDT
+SUBSCRIPTION_DAYS = 30
+DAILY_LIMIT = 50
+
+# Замени на username своего бота (без @)
+BOT_USERNAME = "YOUR_BOT_USERNAME"
